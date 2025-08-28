@@ -9,15 +9,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="home">
     <header class="navbar-container">
         <div class="logo">
-            <img src="assets/img/Logo2.png" alt="Fani Decoration Logo">
+            <img src="assets/img/Logo.png" alt="Fani Decoration Logo">
         </div>
         <nav class="nav-list">
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -34,9 +34,9 @@
                 <button class="buttonArrow" id="right">&#10095;</button>
             </div>
         </section>
-        <section class="content">
-            <div class="container">
-                <h2 class="section-title" id="services">Our Services</h2>
+        <section class="service-section">
+            <h2 class="section-title">Our Services</h2>
+            <article class="service-container">
                 <div class="services">
                     <div class="service-item">
                         <img src="assets/img/dekor1.JPG" alt="Service 1">
@@ -59,10 +59,58 @@
                         <p>Add a touch of magic to your parties with our vibrant and fun decoration ideas.</p>
                     </div>
                 </div>
+            </article>
+        </section>
+        <!-- Gallery -->
+         <section class="gallery-section">
+             <h2 class="section-title">Gallery</h2>
+            <div class="gallery-container" id="gallery">
+                <div class="gallery">
+                    <img src="assets/gallery/gallery1.JPG" alt="Gallery 1">
+                    <img src="assets/gallery/gallery2.JPG" alt="Gallery 2">
+                    <img src="assets/gallery/gallery3.JPG" alt="Gallery 3">
+                    <img src="assets/gallery/gallery4.JPG" alt="Gallery 4">
+                    <img src="assets/gallery/gallery5.JPG" alt="Gallery 5">
+                    <img src="assets/gallery/gallery6.JPG" alt="Gallery 6">
+                </div>
             </div>
         </section>
-
+        <!-- About -->
+        <section class="about-section">
+            <h2 class="section-title" id="about">About Us</h2>
+            <div class="about-container">
+                <article class="about-main">
+                    <div class="about-content">
+                        <div class="about-image">
+                            <img src="assets/img/Logo2.png" alt="Fani Decoration Logo" class="about-logo">
+                        </div>
+                        <div class="about-text">
+                            <p>Fani Decoration is a premier decoration service provider specializing in wedding, event, and party decorations. With years of experience and a passion for creativity, we bring your vision to life with stunning designs and impeccable execution.</p>
+                        </div>
+                    </div>
+                </article>
+                <aside class="about-aside">
+                    <h3>Meet the Founder</h3>
+                    <img src="assets/img/founder.png" alt="Foto Founder" class="profile-photo">
+                    <p><strong>Fani</strong><br>Founder & Lead Decorator</p>
+                    <p>Passionate about creating unforgettable decoration experiences.</p>
+                </aside>
+            </div>
+        </section>
+        <!-- Contact -->
+         <section class="contact-section">
+            <div class="contact-container" id="contact">
+                <h2 class="section-title">Contact Us</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
     </main>
+    <!-- footer -->
     <footer>
         <p>&copy; 2025 Fani Decoration. All rights reserved.</p>
     </footer>
